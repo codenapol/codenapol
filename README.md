@@ -1,16 +1,26 @@
-## Hi there 👋
+# CodeNapol
 
-<!--
-**codenapol/codenapol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Pentester. I build defensive tooling for Linux.
 
-Here are some ideas to get you started:
+[Website](https://www.mellisec.fr) · [Codeberg](https://codeberg.org/codeNapol) · github.revision071@passinbox.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### whoami
+
+Pentester. What I publish here is the other side of the job: system hardening,
+integrity monitoring, honeypots. Breaking things is what tells me what to build.
+
+Mostly C++ on Debian and Kali. I write tools I actually run on my own machines.
+
+---
+
+### Projects
+
+**[SPP](https://github.com/codenapol/SPP)** Linux hardening tool with a terminal UI.
+sysctl, SELinux, AppArmor, SSH, DNS and file integrity, all revertible.
+Mapped to the ANSSI Linux guide.
+
+**[Mellisec](https://www.mellisec.fr)** A honeypot network that correlates
+observed attacks and shares the resulting blocklist between participants.
+Early stage, first nodes running.
