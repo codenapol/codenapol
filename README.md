@@ -4,7 +4,11 @@
   Pentester. I build defensive tooling for Linux.
 </p>
 
-[Website](https://www.mellisec.fr) · [Codeberg](https://codeberg.org/codeNapol) · github.revision071@passinbox.com
+<p align="center">
+  <a href="https://www.mellisec.fr">Website</a> ·
+  <a href="https://codeberg.org/codeNapol">Codeberg</a> ·
+  <a href="mailto:github.revision071@passinbox.com">github.revision071@passinbox.com</a>
+</p>
 
 ---
 
