@@ -26,7 +26,3 @@ Mostly C++ on Debian and Kali. I write tools I actually run on my own machines.
 **[SPP](https://github.com/codenapol/SPP)** Linux hardening tool with a terminal UI.
 sysctl, SELinux, AppArmor, SSH, DNS and file integrity, all revertible.
 Mapped to the ANSSI Linux guide.
-
-**[Mellisec](https://www.mellisec.fr)** A honeypot network that correlates
-observed attacks and shares the resulting blocklist between participants.
-Early stage, first nodes running.
